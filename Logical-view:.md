@@ -1,0 +1,1 @@
+![](ConferenseManagementSystem/diagrams/LogicalView.png)
