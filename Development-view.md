@@ -1,0 +1,1 @@
+![](https://github.com/dimaskorohodov/ConferenseManagementSystem/blob/develop/diagrams/DevelopmentView.png)
