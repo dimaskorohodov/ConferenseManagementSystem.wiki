@@ -1,1 +1,1 @@
-![](ConferenseManagementSystem/diagrams/LogicalView.png)
+![](https://github.com/dimaskorohodov/ConferenseManagementSystem/blob/develop/diagrams/LogicalView.png)
