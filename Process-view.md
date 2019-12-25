@@ -1,1 +1,2 @@
 ![Administrator process view](https://github.com/dimaskorohodov/ConferenseManagementSystem/blob/develop/diagrams/CaseViewAdmin.png)![](https://github.com/dimaskorohodov/ConferenseManagementSystem/blob/develop/diagrams/CaseViewUser.png)
+![](https://github.com/dimaskorohodov/Conferen![](https://github.com/dimaskorohodov/ConferenseManagementSystem/blob/develop/diagrams/CaseViewModerator.png)seManagementSystem/blob/develop/diagrams/CaseViewSpeaker.png)
